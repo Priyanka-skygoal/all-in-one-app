@@ -1,0 +1,73 @@
+
+<div id="delivery-calculator" class="delivery-calculator">
+  <h3>Check Delivery Availability</h3>
+
+  <div class="delivery-input-row">
+    <input
+      type="text"
+      id="delivery-pincode"
+      placeholder="Enter 6-digit pincode"
+      maxlength="6"
+      inputmode="numeric"
+    >
+
+    <button type="button" id="check-delivery">
+      Check
+    </button>
+  </div>
+
+  <p id="delivery-result" aria-live="polite"></p>
+</div>
+
+<style>
+  .delivery-calculator {
+    margin: 15px 0;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+
+  .delivery-calculator h3 {
+    font-size: 15px;
+    margin: 0 0 10px;
+  }
+
+  .delivery-input-row {
+    display: flex;
+    gap: 8px;
+  }
+
+  .delivery-input-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+
+  .delivery-input-row button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 5px;
+    background: #258445;
+    color: white;
+    cursor: pointer;
+  }
+
+  #delivery-result {
+    margin: 10px 0 0;
+    font-size: 13px;
+  }
+</style>
+
+<script src="{{ 'delivery-message.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Distance Calculator",
+  "target": "section",
+  "settings": []
+}
+{% endschema %}
+
+

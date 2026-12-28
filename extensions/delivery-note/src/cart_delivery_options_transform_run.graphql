@@ -1,0 +1,21 @@
+query RunInput {
+  cart {
+    deliveryGroups {
+      deliveryAddress {
+        zip
+      }
+    }
+    lines {
+      merchandise {
+        ... on ProductVariant {
+          product {
+            title
+            blockedPincodes: metafield(namespace: "custom", key: "blocked_pincodes") {
+              value
+            }
+          }
+        }
+      }
+    }
+  }
+}

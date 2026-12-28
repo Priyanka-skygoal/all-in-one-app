@@ -1,0 +1,6 @@
+name = "delivery-cart"
+type = "theme"
+uid = "b8b71169-eeaf-9835-031e-a9f6329dd918585af875"
+api_version = "2025-07"
+
+target = "purchase.thank-you.block.render"
