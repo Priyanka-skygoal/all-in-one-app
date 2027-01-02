@@ -1,7 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "1fab76918cc14696420c35e9b55dbaa1"
-application_url = "https://example.com"
+application_url = "https://skygoal-kyc-provider-shopify-plugin.zbldc7.easypanel.host"
 embedded = true
 name = "All in One App"
 
@@ -73,14 +73,13 @@ api_version = "2026-10"
   query_filter = "product.status:'ACTIVE'"
 
 [auth]
-redirect_urls = [ ]
+redirect_urls = [ "https://skygoal-kyc-provider-shopify-plugin.zbldc7.easypanel.host/auth/callback" ]
 
 [build]
 include_config_on_deploy = true
 automatically_update_urls_on_dev = true
 
-
 [app_proxy]
-url = "/apps/distance-rate"
+url = "https://skygoal-kyc-provider-shopify-plugin.zbldc7.easypanel.host/apps/distance-rate"
 prefix = "apps"
 subpath = "distance-rate"
